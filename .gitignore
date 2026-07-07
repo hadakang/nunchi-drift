@@ -6,3 +6,8 @@ build/
 *.egg-info/
 .pytest_cache/
 .DS_Store
+
+# API keys — never commit
+.env
+.env.*
+*.secret
